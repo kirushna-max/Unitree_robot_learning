@@ -1,0 +1,17 @@
+imageio[ffmpeg]
+mjlab==1.1.1
+mujoco
+noise
+numpy
+opencv-python
+prettytable
+pygame
+pynvml
+rsl_rl @ git+https://github.com/leggedrobotics/rsl_rl.git
+tensorboard
+torch
+tqdm
+tyro
+unitree_sdk2py
+viser
+wandb
